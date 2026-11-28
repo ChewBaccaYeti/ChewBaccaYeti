@@ -23,7 +23,11 @@ jobs:
           plugin_isocalendar: yes
           plugin_languages: yes
           plugin_stars: yes
-          config_order: base.header, isocalendar, languages, stars
+          plugin_achievements: yes
+          plugin_leetcode: yes
+          plugin_leetcode_user: ChewBaccaYeti
+          plugin_leetcode_sections: solved, skills, recent
+          config_order: base.header, isocalendar, languages, stars, achievements
           filename: github-metrics.svg
       - uses: lowlighter/metrics@latest
         with:
@@ -39,3 +43,4 @@ jobs:
           file_pattern: |
             github-metrics.svg
             metrics.plugin.topics.icons.svg
+            metrics.plugin.leetcode.svg
