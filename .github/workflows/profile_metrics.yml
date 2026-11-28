@@ -15,7 +15,7 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v3
-      - uses: lowlighter/metrics@latest
+      - - uses: lowlighter/metrics@v3.34
         with:
           token: ${{ secrets.PROFILE_METRICS }}
           config_timezone: Europe/Berlin
@@ -29,7 +29,7 @@ jobs:
           plugin_leetcode_sections: solved, skills, recent
           config_order: base.header, isocalendar, languages, stars, achievements
           filename: github-metrics.svg
-      - uses: lowlighter/metrics@latest
+      - - uses: lowlighter/metrics@v3.34
         with:
           filename: metrics.plugin.topics.icons.svg
           token: NOT_NEEDED
